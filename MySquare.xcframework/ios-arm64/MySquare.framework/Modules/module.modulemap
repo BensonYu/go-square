@@ -1,0 +1,8 @@
+framework module "MySquare" {
+	header "ref.h"
+    header "Mysquare.objc.h"
+    header "Universe.objc.h"
+    header "MySquare.h"
+
+    export *
+}
